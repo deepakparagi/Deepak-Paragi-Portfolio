@@ -569,7 +569,7 @@ export default function CipherInstrumentScene({
         item.group.rotation.y = THREE.MathUtils.lerp(item.group.rotation.y, targetRotY, layerSmooth);
         item.group.rotation.x = THREE.MathUtils.lerp(item.group.rotation.x, targetRotX, layerSmooth);
 
-        const dz = Math.abs(currentZ - (item.z + (s.isMobile ? 6.4 : 4.6)));
+        const dz = Math.abs(currentZ - (item.z + (s.isMobile ? 8.6 : 4.6)));
         if (dz < nearestDist) {
           nearestDist = dz;
           nearestIdx = idx;

@@ -72,7 +72,7 @@ export default function CipherExperience() {
     (idx: number) => {
       setHasEntered(true);
       setExplodedIndex(idx);
-      const offset = prefs.isMobile ? 7.4 : 5.7;
+      const offset = prefs.isMobile ? 9.4 : 5.7;
       setTargetZ(CHAMBER_ZS[idx] + offset);
       playTone(420, 0.3);
     },
@@ -93,7 +93,7 @@ export default function CipherExperience() {
       } else if (z <= -90) {
         setTargetZ(-94);
       } else {
-        setTargetZ(z + (prefs.isMobile ? 6.4 : 4.6));
+        setTargetZ(z + (prefs.isMobile ? 8.6 : 4.6));
       }
       playTone(340, 0.2);
     },
@@ -204,11 +204,11 @@ export default function CipherExperience() {
       )}
 
       {/* Peripheral Corner Masthead */}
-      <header className="fixed top-4 sm:top-6 inset-x-4 sm:inset-x-8 z-30 flex items-center justify-between gap-4 font-mono text-[9.5px] sm:text-[10.5px] uppercase tracking-[0.2em] pointer-events-none">
-        <div className="truncate max-w-[50vw] pointer-events-auto">
+      <header className="fixed top-4 sm:top-6 inset-x-4 sm:inset-x-8 z-30 flex items-center justify-between gap-3 font-mono text-[9.5px] sm:text-[10.5px] uppercase tracking-[0.16em] sm:tracking-[0.2em] pointer-events-none">
+        <div className="truncate max-w-[44vw] pointer-events-auto">
           {PROFILE_INFO.name} // AI ENGINEER
         </div>
-        <div className="flex items-center gap-4 sm:gap-6 pointer-events-auto">
+        <div className="flex items-center gap-3.5 sm:gap-6 shrink-0 pointer-events-auto whitespace-nowrap">
           <button
             type="button"
             onClick={() => {
@@ -216,14 +216,14 @@ export default function CipherExperience() {
               setSoundEnabled(next);
               if (next) playTone(320, 0.25);
             }}
-            className="opacity-75 hover:opacity-100 transition-opacity cursor-pointer"
+            className="opacity-75 hover:opacity-100 transition-opacity cursor-pointer whitespace-nowrap"
           >
             AUDIO · {soundEnabled ? "ON" : "OFF"}
           </button>
           <button
             type="button"
             onClick={() => setIndexOpen(true)}
-            className={`border-b pb-0.5 cursor-pointer transition-opacity opacity-90 hover:opacity-100 ${
+            className={`border-b pb-0.5 cursor-pointer transition-opacity opacity-90 hover:opacity-100 whitespace-nowrap ${
               sunlit ? "border-[#1b38d8] text-[#1b38d8]" : "border-[#c87b42] text-[#c87b42]"
             }`}
           >
