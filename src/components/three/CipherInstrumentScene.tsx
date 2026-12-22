@@ -110,14 +110,14 @@ function buildLogicPlaneTexture(project: PortfolioProject): THREE.CanvasTexture 
   ];
 
   let y = 148;
-  ctx.font = "400 19px monospace";
+  ctx.font = "400 17px monospace";
   lines.forEach((raw) => {
     const words = raw.split(" ");
     let current = "";
     const wrapped: string[] = [];
     words.forEach((w) => {
       const test = current ? `${current} ${w}` : w;
-      if (ctx.measureText(test).width > 840) {
+      if (ctx.measureText(test).width > 790) {
         wrapped.push(current);
         current = w;
       } else {

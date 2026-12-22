@@ -243,7 +243,7 @@ export default function CipherExperience() {
       {/* ACT I — APERTURE CALIBRATION GATE */}
       <section
         aria-label="Opening Aperture"
-        className={`fixed inset-0 z-25 flex flex-col items-center justify-center px-6 text-center transition-all duration-700 ${
+        className={`fixed inset-0 z-[25] flex flex-col items-center justify-center px-6 text-center transition-all duration-700 ${
           hasEntered ? "opacity-0 invisible pointer-events-none" : "opacity-100 visible pointer-events-auto"
         }`}
         style={{
@@ -289,7 +289,7 @@ export default function CipherExperience() {
       {hasEntered && explodedIndex === -1 && !showExit && activeSpecimen && (
         <section
           aria-label="Active Chamber Project"
-          className="fixed inset-x-4 sm:inset-x-9 bottom-[72px] sm:bottom-[86px] z-15 pointer-events-none max-w-xl"
+          className="fixed inset-x-4 sm:inset-x-9 bottom-[72px] sm:bottom-[86px] z-[15] pointer-events-none max-w-xl"
         >
           <div className="font-mono text-[10.5px] uppercase tracking-[0.22em] text-[#c87b42] mb-1.5">
             CHAMBER {activeSpecimen.index} // {activeSpecimen.category} · {activeSpecimen.status}
@@ -320,7 +320,7 @@ export default function CipherExperience() {
       {explodedIndex !== -1 && (
         <section
           aria-label="Exploded Specimen Details"
-          className="fixed inset-x-4 sm:inset-x-9 bottom-[66px] sm:bottom-[76px] z-22 pointer-events-auto"
+          className="fixed inset-x-4 sm:inset-x-9 bottom-[66px] sm:bottom-[76px] z-[22] pointer-events-auto"
         >
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-8 items-end bg-[#11100e]/82 backdrop-blur-sm p-4 sm:p-5 border-t border-[#c87b42]/50">
             <div className="lg:col-span-4 space-y-1.5">
@@ -399,7 +399,7 @@ export default function CipherExperience() {
       {showExit && (
         <section
           aria-label="Contact and GitHub Telemetry"
-          className="fixed inset-0 z-18 flex flex-col justify-center px-5 sm:px-10 max-w-6xl mx-auto pointer-events-auto"
+          className="fixed inset-0 z-[18] flex flex-col justify-center px-5 sm:px-10 max-w-6xl mx-auto pointer-events-auto"
         >
           <div className="font-mono text-[10.5px] uppercase tracking-[0.22em] text-[#1b38d8] mb-3">
             360° // EXIT CHAMBER — {PROFILE_INFO.name}
