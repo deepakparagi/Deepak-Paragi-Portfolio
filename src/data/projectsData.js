@@ -1,5 +1,5 @@
 import shingriImg from '../assets/shingri.png';
-import gadagImg from '../assets/Gadag_info.png';
+import gadagImg from '../assets/gadag_info.png';
 import khansFitnessImg from '../assets/Khans fitness.png';
 import deepcipherImg from '../assets/Deepcipher studio.png';
 import gridmindImg from '../assets/Gridmind Energy.png';
